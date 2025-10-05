@@ -1,0 +1,2 @@
+[console_scripts]
+mcp-code-server = mcp_code_context.server:main

@@ -1,0 +1,17 @@
+LICENSE
+README.md
+pyproject.toml
+mcp_code_context/__init__.py
+mcp_code_context/chunker.py
+mcp_code_context/embeddings.py
+mcp_code_context/server.py
+mcp_code_context/vector_store.py
+mcp_code_context_server.egg-info/PKG-INFO
+mcp_code_context_server.egg-info/SOURCES.txt
+mcp_code_context_server.egg-info/dependency_links.txt
+mcp_code_context_server.egg-info/entry_points.txt
+mcp_code_context_server.egg-info/requires.txt
+mcp_code_context_server.egg-info/top_level.txt
+tests/test_chunker.py
+tests/test_embeddings.py
+tests/test_vector_store.py

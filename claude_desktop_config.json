@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "CodeMind": {
+      "command": "/Users/akshatgupta/Documents/mcp_server_code_context/venv/bin/python",
+      "args": ["-m", "mcp_code_context.server"],
+      "env": {
+        "USE_FAISS": "true",
+        "FAISS_INDEX_PATH": "/Users/akshatgupta/Documents/mcp_server_code_context/vector_data/code.index",
+        "PYTHONPATH": "/Users/akshatgupta/Documents/mcp_server_code_context",
+        "KMP_DUPLICATE_LIB_OK": "TRUE"
+      }
+    }
+  }
+}
+
